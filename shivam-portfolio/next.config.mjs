@@ -5,7 +5,7 @@ const csp =
 export default {
   poweredByHeader: false,
   outputFileTracingIncludes: {
-    "/api/ask": ["./src/content/projects/**/*.mdx", "./src/content/writing/**/*.mdx"],
+    "/api/ask": ["./src/content/**/*"],
   },
   async headers() {
     return [
