@@ -1,0 +1,719 @@
+<!DOCTYPE html><html lang="en"><head><script>window.addEventListener("error", e=>{let d=document.getElementById("diag");if(d&&e.message)d.append(e.message+" | ")})</script><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/css/e2366d88a99bb204.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/webpack-2f9d6a6511632ff0.js"/><script src="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/4bd1b696-92152b0f5947070d.js" async=""></script><script src="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/794-d1a40dcf24d651d9.js" async=""></script><script src="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/main-app-aa633bcc45cf8a70.js" async=""></script><script src="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/500-b13bb91f5a6311b6.js" async=""></script><script src="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/app/layout-4cddb802fcbd8b6f.js" async=""></script><script src="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/app/error-a273aa3a25442a3e.js" async=""></script><script src="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/app/resume/page-b51562fc0268ff5c.js" async=""></script><title>Résumé · Shivam Kumar</title><meta name="description" content="Printable education, experience and project summary."/><meta name="robots" content="noindex, nofollow"/><meta property="og:title" content="Résumé · Shivam Kumar"/><meta property="og:description" content="Printable education, experience and project summary."/><meta name="twitter:card" content="summary"/><meta name="twitter:title" content="Résumé · Shivam Kumar"/><meta name="twitter:description" content="Printable education, experience and project summary."/><link rel="icon" href="/icon.svg?c9e1c5c023d717e0" type="image/svg+xml" sizes="any"/><script src="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script><style>:root {
+  --bg: #09090b;
+  --panel: #111113;
+  --text: #fafafa;
+  --dim: #a1a1aa;
+  --line: #29292e;
+  --mint: #5eead4;
+  --hover: #1d2224;
+  color-scheme: dark;
+}
+.light {
+  --bg: #fafbfc;
+  --panel: white;
+  --text: #121419;
+  --dim: #515563;
+  --line: #d7dce1;
+  --mint: #00766c;
+  --hover: #e6f4f0;
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+  scroll-margin-top: 92px;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    16px/1.6 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: anywhere;
+}
+.wrap {
+  width: min(1200px, 100% - clamp(40px, 8vw, 96px));
+  margin: auto;
+}
+header {
+  position: sticky;
+  top: 0;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--line);
+  z-index: 5;
+}
+.row,
+nav,
+.tools,
+.brand,
+button,
+.btn,
+.talk,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.row {
+  justify-content: space-between;
+}
+header > .row {
+  height: 80px;
+}
+.brand {
+  font-size: 19px;
+  letter-spacing: -0.7px;
+  font-weight: 650;
+  gap: 10px;
+}
+.brand svg,
+small,
+a:hover,
+button:hover,
+[aria-current] {
+  color: var(--mint);
+}
+nav {
+  gap: clamp(16px, 2vw, 32px);
+  color: var(--dim);
+}
+a,
+button {
+  color: inherit;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+}
+header a,
+button,
+.btn {
+  font-size: 14px;
+  font-weight: 550;
+}
+button {
+  background: none;
+  border: 0;
+  padding: 6px;
+  justify-content: center;
+}
+.tools {
+  gap: 12px;
+}
+.tools svg,
+.btn svg {
+  width: 18px;
+  height: 18px;
+}
+.shortcut,
+.talk,
+.btn {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  gap: 9px;
+  padding: 9px 15px;
+}
+.shortcut {
+  padding: 5px 9px;
+  font: 12px monospace;
+  color: var(--dim);
+}
+.mobile,
+.moon,
+.light .sun {
+  display: none;
+}
+.light .moon {
+  display: block;
+}
+.btn {
+  display: inline-flex;
+  padding: 13px 21px;
+  justify-content: center;
+}
+.btn:hover,
+.talk:hover {
+  background: var(--hover);
+}
+.primary,
+.primary:hover {
+  background: #5eead4;
+  color: #041612;
+  border-color: transparent;
+}
+.primary:hover {
+  filter: brightness(1.1);
+}
+:focus-visible {
+  outline: 3px solid var(--mint);
+  outline-offset: 4px;
+}
+.skip {
+  position: fixed;
+  top: -100px;
+  background: var(--panel);
+  z-index: 9;
+  padding: 10px;
+}
+.skip:focus {
+  top: 10px;
+}
+dialog,
+input {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+}
+dialog {
+  width: min(480px, 94vw);
+  max-height: 80dvh;
+}
+dialog::backdrop {
+  background: #000a;
+}
+dialog a {
+  display: block;
+  padding: 10px;
+}
+input {
+  font: inherit;
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+}
+section,
+article {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--line);
+}
+h1,
+h2,
+h3 {
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+  margin: 0 0 22px;
+  font-weight: 600;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(42px, 6vw, 78px);
+}
+h2 {
+  font-size: clamp(32px, 4vw, 48px);
+}
+h3 {
+  font-size: clamp(24px, 3vw, 34px);
+}
+p,
+.caption,
+figcaption,
+td {
+  color: var(--dim);
+  max-width: 64ch;
+}
+small,
+code,
+.caption,
+figcaption {
+  font:
+    12px/1.6 ui-monospace,
+    Menlo,
+    monospace;
+}
+small {
+  display: block;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.actions {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+@media (max-width: 1020px) {
+  nav,
+  .shortcut {
+    display: none;
+  }
+  .mobile {
+    display: flex;
+  }
+  header > .row {
+    height: 68px;
+  }
+}
+@media (max-width: 560px) {
+  .tools,
+  .brand {
+    gap: 6px;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  .brand svg {
+    width: 24px;
+  }
+  .talk {
+    font-size: 13px;
+    padding: 6px 9px;
+  }
+  .talk svg {
+    display: none;
+  }
+  .row {
+    gap: 8px;
+  }
+  .btn {
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+  section,
+  article {
+    padding: 42px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+  padding: 36px 0;
+  border-top: 1px solid var(--line);
+  align-items: center;
+}
+.item > div:only-child {
+  grid-column: 1/-1;
+}
+.item h3 {
+  margin-bottom: 12px;
+}
+.item svg {
+  color: var(--mint);
+}
+code {
+  color: var(--dim);
+}
+table {
+  width: 100%;
+  text-align: left;
+  font:
+    14px/1.6 ui-monospace,
+    monospace;
+}
+caption {
+  text-align: left;
+  color: var(--dim);
+  margin-bottom: 12px;
+}
+th {
+  font-weight: 400;
+}
+td:last-child {
+  text-align: right;
+  color: var(--mint);
+}
+td {
+  padding: 8px;
+}
+td:nth-child(2) {
+  width: 38%;
+}
+.bar {
+  background: var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.bar div {
+  background: var(--mint);
+  height: 6px;
+}
+tr:last-child .bar div {
+  background: #9097ec;
+}
+article {
+  max-width: 840px;
+  margin: auto;
+}
+article h2 {
+  font-size: 30px;
+  margin-top: 44px;
+}
+article p {
+  font-size: 18px;
+}
+article a,
+p a,
+.accent {
+  color: var(--mint);
+}
+figure {
+  margin: 32px 0;
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+figure span {
+  display: inline-block;
+  color: var(--mint);
+  padding: 6px;
+  font: 14px monospace;
+}
+.caption,
+figcaption {
+  margin-top: 12px;
+}
+@media (max-width: 800px) {
+  .item {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  table {
+    font-size: 12px;
+  }
+  td {
+    padding: 5px;
+  }
+}
+.hero {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: center;
+  padding: 64px 0;
+  position: relative;
+}
+.intro {
+  grid-column: span 6;
+  z-index: 1;
+}
+.intro small:before {
+  content: "";
+  display: inline-block;
+  height: 1px;
+  width: 32px;
+  vertical-align: middle;
+  margin-right: 12px;
+  background: currentColor;
+}
+.hero h1 {
+  font-size: clamp(48px, 6.5vw, 86px);
+  letter-spacing: -0.065em;
+  line-height: 1.04;
+  margin: 22px 0;
+}
+.hero h1 span {
+  color: var(--mint);
+}
+.hero p,
+.lead {
+  font-size: clamp(18px, 1.65vw, 22px);
+  line-height: 1.5;
+  letter-spacing: -0.018em;
+  max-width: 43ch;
+  margin: 0 0 32px;
+}
+.location,
+.heading a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--dim);
+  font-size: 14px;
+  margin-top: 24px;
+}
+.heading {
+  margin-bottom: 32px;
+}
+.heading a {
+  margin: 0;
+  color: var(--mint);
+}
+.heading h2 {
+  margin: 0;
+  font-size: clamp(30px, 3vw, 40px);
+}
+.field {
+  grid-column: span 6;
+  position: relative;
+  aspect-ratio: 1.19;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.orb {
+  position: absolute;
+  inset: -7% max(-5%, -3vw) 2%;
+  background:
+    url(file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/public/field.webp) center/contain no-repeat,
+    radial-gradient(ellipse, #12313980, transparent 68%);
+  pointer-events: none;
+}
+.light .orb {
+  filter: saturate(1.6) brightness(0.72);
+}
+.orb:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse, #0006, transparent 71%);
+}
+.field > .btn {
+  position: relative;
+  background: var(--panel);
+  border-radius: 32px;
+}
+#work {
+  padding-top: 44px;
+}
+#work .item:first-of-type {
+  background: var(--panel);
+  padding: clamp(20px, 3vw, 44px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+#work .item:hover {
+  border-color: var(--mint);
+}
+#work .item:nth-of-type(2) {
+  border: 0;
+}
+@media (max-width: 800px) {
+  .hero {
+    display: block;
+    padding: 48px 0 32px;
+  }
+  .hero h1 {
+    font-size: clamp(43px, 12.7vw, 72px);
+  }
+  .field {
+    max-width: 510px;
+    margin: 24px auto 0;
+  }
+  .hero p {
+    margin-bottom: 24px;
+  }
+  .intro small {
+    font-size: 10px;
+  }
+  .intro small:before {
+    width: 20px;
+  }
+  .location {
+    margin-top: 18px;
+  }
+  .heading a {
+    font-size: 13px;
+  }
+  .heading {
+    margin-bottom: 22px;
+  }
+}
+@media print {
+  header,
+  .skip,
+  button,
+  figure,
+  footer {
+    display: none !important;
+  }
+  :root,
+  .light {
+    --text: black;
+    --dim: #222;
+    --mint: #143932;
+    --bg: white;
+  }
+  article,
+  .item {
+    display: block;
+    padding: 0;
+  }
+  article h1 {
+    font-size: 28px;
+  }
+  article h2,
+  article h3 {
+    font-size: 17px;
+    margin: 10px 0;
+  }
+  article p,
+  small {
+    font-size: 11px;
+    margin: 5px 0;
+  }
+}
+.launch,
+.simulation {
+  position: relative;
+}
+.launch {
+  text-align: center;
+}
+.launch .btn {
+  margin: auto;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  box-shadow: 0 6px 38px #030a1433;
+}
+.launch svg,
+.flow {
+  color: var(--mint);
+}
+.launch .btn:hover {
+  border-color: var(--mint);
+}
+.launch .caption {
+  background: var(--bg);
+  border-radius: 8px;
+  font-size: 11px;
+  margin-top: 9px;
+}
+.simulation {
+  width: 100%;
+  max-width: 540px;
+  margin: auto;
+  padding: clamp(18px, 3vw, 32px);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+.flow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 18px 0;
+}
+.simulation ol {
+  padding-left: 18px;
+  font-size: 14px;
+}
+.simulation .actions {
+  gap: 6px;
+}
+.field:has(.simulation) {
+  aspect-ratio: auto;
+}
+.field:has(.simulation) .orb {
+  opacity: 0.2;
+}
+@media (max-width: 400px) {
+  .hero .actions {
+    gap: 6px;
+  }
+  .hero .btn {
+    padding: 11px;
+    font-size: 12px;
+  }
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  max-width: 340px;
+  gap: 4px;
+  text-align: center;
+  color: var(--mint);
+}
+.grid div {
+  background: var(--hover);
+  padding: 6px;
+}
+[aria-pressed="true"] {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+article > .simulation {
+  margin: 24px 0;
+}
+.hero h1 {
+  letter-spacing: -0.055em;
+  word-spacing: 0.03em;
+}
+.light .orb {
+  background-image: url(file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/public/field.webp);
+}
+footer {
+  padding: 36px 0;
+  color: var(--dim);
+}
+footer a {
+  margin-right: 16px;
+}
+article input {
+  margin: 14px 0;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--panel);
+  padding: 20px;
+}
+article img {
+  max-width: 100%;
+  height: auto;
+}
+.hero p {
+  text-wrap: balance;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .orb {
+    animation: drift 4s ease-out both;
+  }
+  @keyframes drift {
+    from {
+      opacity: 0.3;
+      transform: translateY(8px) rotate(-4deg);
+    }
+    to {
+      transform: none;
+    }
+  }
+  a,
+  button {
+    transition:
+      color 0.2s,
+      background-color 0.2s,
+      border-color 0.2s;
+  }
+}
+@media (max-width: 340px) {
+  .talk {
+    display: none;
+  }
+}
+
+@media (scripting: none) {
+  button,
+  .tools button,
+  .mobile,
+  #question,
+  label[for="question"] {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .orb {
+    inset: -5% -3vw 8%;
+  }
+}
+</style></head><body><div hidden=""><!--$--><!--/$--></div><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shivam Kumar","sameAs":["https://github.com/shivam060404"]}</script><a class="skip" href="#main">Skip to content</a><script>((a,b,c,d,e,f,g,h)=>{let i=document.documentElement,j=["light","dark"];function k(b){var c;(Array.isArray(a)?a:[a]).forEach(a=>{let c="class"===a,d=c&&f?e.map(a=>f[a]||a):e;c?(i.classList.remove(...d),i.classList.add(f&&f[b]?f[b]:b)):i.setAttribute(a,b)}),c=b,h&&j.includes(c)&&(i.style.colorScheme=c)}if(d)k(d);else try{let a=localStorage.getItem(b)||c,d=g&&"system"===a?window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light":a;k(d)}catch(a){}})("class","theme","dark",null,["light","dark"],null,false,true)</script><header><div class="wrap row"><a class="brand" href="/"><svg width="32" height="32" viewBox="-16 -16 32 32" aria-hidden="true"><path transform="rotate(0)" d="M0 -15V15" stroke="currentColor" stroke-width="3.8"></path><path transform="rotate(30)" d="M0 -15V15" stroke="currentColor" stroke-width="3.8"></path><path transform="rotate(60)" d="M0 -15V15" stroke="currentColor" stroke-width="3.8"></path><path transform="rotate(90)" d="M0 -15V15" stroke="currentColor" stroke-width="3.8"></path><path transform="rotate(120)" d="M0 -15V15" stroke="currentColor" stroke-width="3.8"></path><path transform="rotate(150)" d="M0 -15V15" stroke="currentColor" stroke-width="3.8"></path></svg>Shivam Kumar</a><nav><a href="/">Home</a><a href="/projects">Projects</a><a href="/experience">Experience</a><a href="/research">Research</a><a href="/lab">AI Lab</a><a href="/about">About</a></nav><div class="tools"><button class="shortcut" aria-label="Command menu"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg> ⌘ K</button><button aria-label="Switch theme"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun sun" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon moon" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg></button><a class="talk" href="/contact">Let’s talk <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><button class="mobile" aria-label="Menu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div><dialog aria-label="Navigate"><div class="row"><input autofocus="" placeholder="Search pages" aria-label="Search pages" value=""/><button aria-label="Close"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div><a href="/">Home</a><a href="/projects">Projects</a><a href="/experience">Experience</a><a href="/research">Research</a><a href="/lab">AI Lab</a><a href="/about">About</a><a href="/contact">Contact</a><a aria-current="page" href="/resume">Résumé</a><a href="/ask">Ask Shivam</a><a href="/projects/trust-safety-arena">Trust &amp; Safety Adversarial Arena</a><a href="/projects/agentic-mcp-gateway">Agentic MCP Gateway</a><a href="/projects/multi-uav-disaster-response">Multi-UAV Disaster Response</a><a href="/projects/fincoach">FinCoach</a></dialog></header><main id="main" class="wrap"><article><h1>Shivam Kumar</h1><small>AI Engineer · Gandhinagar, India</small><div class="actions"><a class="accent" href="mailto:shivamkumardbg.644@gmail.com">shivamkumardbg.644@gmail.com</a><a href="https://github.com/shivam060404">GitHub ↗</a></div><h2>Experience</h2><div class="item"><div><small>May – August 2026</small><h3>ValueDx Technologies</h3><p>I mapped 87 onboarding steps across 12 stages into 25 node types and 62 relationship types using Neo4j, Apache AGE and PostgreSQL. I designed event-driven checks, document reminders and escalations.</p></div><figure><span>Document event</span> → <span>Validation</span> →<!-- --> <span>Reminder or escalation</span><figcaption>Illustrative onboarding flow · fictional example</figcaption></figure></div><div class="item"><div><small>May – July 2025</small><h3>IIIT Allahabad</h3><p>As a summer research intern, I developed a hybrid DQN and genetic algorithm framework for multi-UAV search and rescue in simulation.</p></div><a class="accent" href="/projects/multi-uav-disaster-response">Read the research →</a></div><h2>Projects</h2><p><a href="/projects/trust-safety-arena">Trust &amp; Safety Adversarial Arena</a> · <!-- -->I built the OpenEnv arena and the GRPO training pipeline using TRL and LoRA.</p><p><a href="/projects/agentic-mcp-gateway">Agentic MCP Gateway</a> · <!-- -->On this team project I worked on workflow orchestration, validation, human approval and parameter redaction.</p><p><a href="/projects/multi-uav-disaster-response">Multi-UAV Disaster Response</a> · <!-- -->As a summer research intern at IIIT Allahabad I developed a hybrid Deep Q-Network and genetic algorithm framework for search and rescue.</p><p><a href="/projects/fincoach">FinCoach</a> · <!-- -->I built the financial coaching platform and the Pandas analytics engine for categorization, visualizations and savings goals.</p><h2>Education &amp; recognition</h2><p>B.Tech in Information and Communication Technology at Pandit Deendayal Energy University, expected May 2027.</p><p>Grand Finale Finalist · Meta PyTorch OpenEnv Hackathon</p><p>2nd Runner-Up · Tic-Tech-Toe Hackathon 2026</p></article><!--$--><!--/$--></main><footer class="wrap actions"><a href="/projects">Projects</a><a href="/experience">Experience</a><a href="/research">Research</a><a href="/about">About</a><a href="/ask">Ask Shivam ↗</a><a href="/lab">AI Lab</a><a href="/resume">Résumé</a><a href="/contact">Contact</a></footer><script>(()=>{"use strict";var e,t,r,o,n,i,a,u,l={},c={};function s(e){var t=c[e];if(void 0!==t)return t.exports;var r=c[e]={exports:{}},o=!0;try{l[e](r,r.exports,s),o=!1}finally{o&&delete c[e]}return r.exports}s.m=l,e=[],s.O=(t,r,o,n)=>{if(r){n=n||0;for(var i=e.length;i>0&&e[i-1][2]>n;i--)e[i]=e[i-1];e[i]=[r,o,n];return}for(var a=1/0,i=0;i<e.length;i++){for(var[r,o,n]=e[i],u=!0,l=0;l<r.length;l++)(!1&n||a>=n)&&Object.keys(s.O).every(e=>s.O[e](r[l]))?r.splice(l--,1):(u=!1,n<a&&(a=n));if(u){e.splice(i--,1);var c=o();void 0!==c&&(t=c)}}return t},s.n=e=>{var t=e&&e.__esModule?()=>e.default:()=>e;return s.d(t,{a:t}),t},r=Object.getPrototypeOf?e=>Object.getPrototypeOf(e):e=>e.__proto__,s.t=function(e,o){if(1&o&&(e=this(e)),8&o||"object"==typeof e&&e&&(4&o&&e.__esModule||16&o&&"function"==typeof e.then))return e;var n=Object.create(null);s.r(n);var i={};t=t||[null,r({}),r([]),r(r)];for(var a=2&o&&e;"object"==typeof a&&!~t.indexOf(a);a=r(a))Object.getOwnPropertyNames(a).forEach(t=>i[t]=()=>e[t]);return i.default=()=>e,s.d(n,i),n},s.d=(e,t)=>{for(var r in t)s.o(t,r)&&!s.o(e,r)&&Object.defineProperty(e,r,{enumerable:!0,get:t[r]})},s.f={},s.e=e=>Promise.all(Object.keys(s.f).reduce((t,r)=>(s.f[r](e,t),t),[])),s.u=e=>"static/chunks/"+e+".685a5f8a1ef7b158.js",s.miniCssF=e=>{},s.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||Function("return this")()}catch(e){if("object"==typeof window)return window}}(),s.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),o={},s.l=(e,t,r,n)=>{if(o[e])return void o[e].push(t);if(void 0!==r)for(var i,a,u=document.getElementsByTagName("script"),l=0;l<u.length;l++){var c=u[l];if(c.getAttribute("src")==e||c.getAttribute("data-webpack")=="_N_E:"+r){i=c;break}}i||(a=!0,(i=document.createElement("script")).charset="utf-8",i.timeout=120,s.nc&&i.setAttribute("nonce",s.nc),i.setAttribute("data-webpack","_N_E:"+r),i.src=s.tu(e)),o[e]=[t];var d=(t,r)=>{i.onerror=i.onload=null,clearTimeout(f);var n=o[e];if(delete o[e],i.parentNode&&i.parentNode.removeChild(i),n&&n.forEach(e=>e(r)),t)return t(r)},f=setTimeout(d.bind(null,void 0,{type:"timeout",target:i}),12e4);i.onerror=d.bind(null,i.onerror),i.onload=d.bind(null,i.onload),a&&document.head.appendChild(i)},s.r=e=>{"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},s.tt=()=>(void 0===n&&(n={createScriptURL:e=>e},"u">typeof trustedTypes&&trustedTypes.createPolicy&&(n=trustedTypes.createPolicy("nextjs#bundler",n))),n),s.tu=e=>s.tt().createScriptURL(e),s.p="file:///Users/shivamkumar/My%20Portfolio/shivam-portfolio/.next/",i={68:0,334:0},s.f.j=(e,t)=>{var r=s.o(i,e)?i[e]:void 0;if(0!==r)if(r)t.push(r[2]);else if(/^(334|68)$/.test(e))i[e]=0;else{var o=new Promise((t,o)=>r=i[e]=[t,o]);t.push(r[2]=o);var n=s.p+s.u(e),a=Error();s.l(n,t=>{if(s.o(i,e)&&(0!==(r=i[e])&&(i[e]=void 0),r)){var o=t&&("load"===t.type?"missing":t.type),n=t&&t.target&&t.target.src;a.message="Loading chunk "+e+" failed.\n("+o+": "+n+")",a.name="ChunkLoadError",a.type=o,a.request=n,r[1](a)}},"chunk-"+e,e)}},s.O.j=e=>0===i[e],a=(e,t)=>{var r,o,[n,a,u]=t,l=0;if(n.some(e=>0!==i[e])){for(r in a)s.o(a,r)&&(s.m[r]=a[r]);if(u)var c=u(s)}for(e&&e(t);l<n.length;l++)o=n[l],s.o(i,o)&&i[o]&&i[o][0](),i[o]=0;return s.O(c)},(u=self.webpackChunk_N_E=self.webpackChunk_N_E||[]).forEach(a.bind(null,0)),u.push=a.bind(null,u.push.bind(u))})();</script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:I[3662,[\"500\",\"static/chunks/500-b13bb91f5a6311b6.js\",\"177\",\"static/chunks/app/layout-4cddb802fcbd8b6f.js\"],\"Shell\"]\n3:I[7121,[],\"\"]\n4:I[7267,[\"500\",\"static/chunks/500-b13bb91f5a6311b6.js\",\"39\",\"static/chunks/app/error-a273aa3a25442a3e.js\"],\"default\"]\n5:I[4581,[],\"\"]\n6:I[8500,[\"500\",\"static/chunks/500-b13bb91f5a6311b6.js\",\"736\",\"static/chunks/app/resume/page-b51562fc0268ff5c.js\"],\"\"]\nd:I[7123,[],\"default\",1]\n:HL[\"/_next/static/css/e2366d88a99bb204.css\",\"style\"]\nb:X\n0:{\"P\":null,\"c\":[\"\",\"resume\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"resume\",{\"children\":[\"__PAGE__\",{},\"$undefined\",\"$undefined\",4608]},\"$undefined\",\"$undefined\",4608]},\"$undefined\",\"$undefined\",4624],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/e2366d88a99bb204.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"suppressHydrationWarning\":true,\"children\":[\"$\",\"body\",null,{\"children\":[[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"Person\\\",\\\"name\\\":\\\"Shivam Kumar\\\",\\\"sameAs\\\":[\\\"https://github.com/shivam060404\\\"]}\"}}],[\"$\",\"a\",null,{\"className\":\"skip\",\"href\":\"#main\",\"children\":\"Skip to content\"}],[\"$\",\"$L2\",null,{\"extra\":[\"AI Lab\"],\"commands\":[[\"Ask Shivam\",\"/ask\"],[\"Trust \u0026 Safety Adversarial Arena\",\"/projects/trust-safety-arena\"],[\"Agentic MCP Gateway\",\"/projects/agentic-mcp-gateway\"],[\"Multi-UAV Disaster Response\",\"/projects/multi-uav-disaster-response\"],[\"FinCoach\",\"/projects/fincoach\"]],\"children\":[[\"$\",\"main\",null,{\"id\":\"main\",\"className\":\"wrap\",\"children\":[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$4\",\"errorStyles\":[],\"errorScripts\":null,\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"section\",null,{\"children\":[[\"$\",\"small\",null,{\"children\":\"404\"}],[\"$\",\"h1\",null,{\"children\":\"Page not found\"}],[\"$\",\"$L6\",null,{\"className\":\"btn\",\"href\":\"/\",\"children\":\"Return home\"}]]}],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}],[\"$\",\"footer\",null,{\"className\":\"wrap actions\",\"children\":[[\"$\",\"$L6\",null,{\"href\":\"/projects\",\"children\":\"Projects\"}],[\"$\",\"$L6\",null,{\"href\":\"/experience\",\"children\":\"Experience\"}],[\"$\",\"$L6\",null,{\"href\":\"/research\",\"children\":\"Research\"}],[\"$\",\"$L6\",null,{\"href\":\"/about\",\"children\":\"About\"}],[\"$\",\"$L6\",null,{\"href\":\"/ask\",\"children\":\"Ask Shivam ↗\"}],[\"$\",\"$L6\",null,{\"href\":\"/lab\",\"children\":\"AI Lab\"}],[\"$\",\"$L6\",null,{\"href\":\"/resume\",\"children\":\"Résumé\"}],[\"$\",\"$L6\",null,{\"href\":\"/contact\",\"children\":\"Contact\"}]]}]]}]]}]}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"article\",null,{\"children\":[[\"$\",\"h1\",null,{\"children\":\"Shivam Kumar\"}],[\"$\",\"small\",null,{\"children\":\"AI Engineer · Gandhinagar, India\"}],[\"$\",\"div\",null,{\"className\":\"actions\",\"children\":[[\"$\",\"a\",null,{\"className\":\"accent\",\"href\":\"mailto:shivamkumardbg.644@gmail.com\",\"children\":\"shivamkumardbg.644@gmail.com\"}],[\"$\",\"a\",null,{\"href\":\"https://github.com/shivam060404\",\"children\":\"GitHub ↗\"}]]}],[\"$\",\"h2\",null,{\"children\":\"Experience\"}],[[\"$\",\"div\",\"ValueDx Technologies\",{\"className\":\"item\",\"children\":[[\"$\",\"div\",null,{\"children\":[[\"$\",\"small\",null,{\"children\":\"May – August 2026\"}],[\"$\",\"h3\",null,{\"children\":\"ValueDx Technologies\"}],[\"$\",\"p\",null,{\"children\":\"I mapped 87 onboarding steps across 12 stages into 25 node types and 62 relationship types using Neo4j, Apache AGE and PostgreSQL. I designed event-driven checks, document reminders and escalations.\"}]]}],[\"$\",\"figure\",null,{\"children\":[[\"$\",\"span\",null,{\"children\":\"Document event\"}],\" → \",[\"$\",\"span\",null,{\"children\":\"Validation\"}],\" →\",\" \",[\"$\",\"span\",null,{\"children\":\"Reminder or escalation\"}],[\"$\",\"figcaption\",null,{\"children\":\"Illustrative onboarding flow · fictional example\"}]]}]]}],[\"$\",\"div\",\"IIIT Allahabad\",{\"className\":\"item\",\"children\":[[\"$\",\"div\",null,{\"children\":[[\"$\",\"small\",null,{\"children\":\"May – July 2025\"}],[\"$\",\"h3\",null,{\"children\":\"IIIT Allahabad\"}],[\"$\",\"p\",null,{\"children\":\"As a summer research intern, I developed a hybrid DQN and genetic algorithm framework for multi-UAV search and rescue in simulation.\"}]]}],[\"$\",\"$L6\",null,{\"className\":\"accent\",\"href\":\"/projects/multi-uav-disaster-response\",\"children\":\"Read the research →\"}]]}]],[\"$\",\"h2\",null,{\"children\":\"Projects\"}],[[\"$\",\"p\",\"trust-safety-arena\",{\"children\":[[\"$\",\"$L6\",null,{\"href\":\"/projects/trust-safety-arena\",\"children\":\"Trust \u0026 Safety Adversarial Arena\"}],\" · \",\"I built the OpenEnv arena and the GRPO training pipeline using TRL and LoRA.\"]}],[\"$\",\"p\",\"agentic-mcp-gateway\",{\"children\":[[\"$\",\"$L6\",null,{\"href\":\"/projects/agentic-mcp-gateway\",\"children\":\"Agentic MCP Gateway\"}],\" · \",\"On this team project I worked on workflow orchestration, validation, human approval and parameter redaction.\"]}],[\"$\",\"p\",\"multi-uav-disaster-response\",{\"children\":[[\"$\",\"$L6\",null,{\"href\":\"/projects/multi-uav-disaster-response\",\"children\":\"Multi-UAV Disaster Response\"}],\" · \",\"As a summer research intern at IIIT Allahabad I developed a hybrid Deep Q-Network and genetic algorithm framework for search and rescue.\"]}],\"$L7\"],\"$L8\",\"$L9\"]}],null,\"$La\"]}],{},null,false,null]},null,false,\"$b\"]},null,false,null],\"$Lc\",false]],\"m\":\"$undefined\",\"G\":[\"$d\",[]],\"S\":true,\"h\":null,\"r\":\"$undefined\",\"s\":\"$undefined\",\"a\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"b\":\"DxRRFei25pwx-btb7ZTc9\"}\ne:I[484,[],\"OutletBoundary\"]\nf:\"$Sreact.suspense\"\n11:I[484,[],\"ViewportBoundary\"]\n13:I[484,[],\"MetadataBoundary\"]\n7:[\"$\",\"p\",\"fincoach\",{\"children\":[[\"$\",\"$L6\",null,{\"href\":\"/projects/fincoach\",\"children\":\"FinCoach\"}],\" · \",\"I built the financial coaching platform and the Pandas analytics engine for categorization, visualizations and savings goals.\"]}]\n8:[\"$\",\"h2\",null,{\"children\":\"Education \u0026 recognition\"}]\n9:[[\"$\",\"p\",null,{\"children\":\"B.Tech in Information and Communication Technology at Pandit Deendayal Energy University, expected May 2027.\"}],[[\"$\",\"p\",\"Grand Finale Finalist · Meta PyTorch OpenEnv Hackathon\",{\"children\":\"Grand Finale Finalist · Meta PyTorch OpenEnv Hackathon\"}],[\"$\",\"p\",\"2nd Runner-Up · Tic-Tech-Toe Hackathon 2026\",{\"children\":\"2nd Runner-Up · Tic-Tech-Toe Hackathon 2026\"}]]]\na:[\"$\",\"$Le\",null,{\"children\":[\"$\",\"$f\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@10\"}]}]\nc:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L11\",null,{\"children\":\"$L12\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L13\",null,{\"children\":[\"$\",\"$f\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L14\"}]}]}],null]}]\nb:C\n12:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]\n15:I[6869,[],\"IconMark\"]\n10:null\n14:[[\"$\",\"title\",\"0\",{\"children\":\"Résumé · Shivam Kumar\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Printable education, experience and project summary.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"robots\",\"content\":\"noindex, nofollow\"}],[\"$\",\"meta\",\"3\",{\"property\":\"og:title\",\"content\":\"Résumé · Shivam Kumar\"}],[\"$\",\"meta\",\"4\",{\"property\":\"og:description\",\"content\":\"Printable education, experience and project summary.\"}],[\"$\",\"meta\",\"5\",{\"name\":\"twitter:card\",\"content\":\"summary\"}],[\"$\",\"meta\",\"6\",{\"name\":\"twitter:title\",\"content\":\"Résumé · Shivam Kumar\"}],[\"$\",\"meta\",\"7\",{\"name\":\"twitter:description\",\"content\":\"Printable education, experience and project summary.\"}],[\"$\",\"link\",\"8\",{\"rel\":\"icon\",\"href\":\"/icon.svg?c9e1c5c023d717e0\",\"type\":\"image/svg+xml\",\"sizes\":\"any\"}],[\"$\",\"$L15\",\"9\",{}]]\n"])</script><output id="diag" style="position:fixed;bottom:0;right:0;color:var(--dim);font-size:10px"></output></body></html>

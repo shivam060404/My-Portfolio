@@ -1,0 +1,97 @@
+
+> shivam-portfolio@1.0.0 lint
+> eslint src tests
+
+
+> shivam-portfolio@1.0.0 typecheck
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+
+> shivam-portfolio@1.0.0 test:unit
+> vitest run tests/*.test.ts
+
+
+ RUN  v4.1.9 /Users/shivamkumar/My Portfolio/shivam-portfolio
+
+
+ Test Files  6 passed (6)
+      Tests  60 passed (60)
+   Start at  13:30:38
+   Duration  394ms (transform 368ms, setup 0ms, import 735ms, tests 215ms, environment 1ms)
+
+
+> shivam-portfolio@1.0.0 build
+> next build --webpack
+
+▲ Next.js 16.3.4 (webpack)
+- Environments: .env
+✓ Running next.config.mjs took 9ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1861ms
+  Running TypeScript ...
+  Finished TypeScript in 1737ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/20) ...
+  Generating static pages using 9 workers (5/20) 
+  Generating static pages using 9 workers (10/20) 
+  Generating static pages using 9 workers (15/20) 
+✓ Generating static pages using 9 workers (20/20) in 474ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /api/ask
+├ ○ /ask
+├ ○ /contact
+├ ○ /experience
+├ ○ /icon.svg
+├ ○ /lab
+├ ○ /projects
+├   /projects/[slug]
+│ ├ ● /projects/trust-safety-arena
+│ ├ ● /projects/agentic-mcp-gateway
+│ ├ ● /projects/multi-uav-disaster-response
+│ └ ● /projects/fincoach
+├ ○ /research
+├ ○ /resume
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+├ ○ /writing
+└ ● /writing/[slug]
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+
+> shivam-portfolio@1.0.0 test:routes
+> NODE_ENV=production node scripts/smoke.cjs
+
+✓ Running next.config.mjs took 11ms
+/ 200
+/about 200
+/ask 200
+/contact 200
+/experience 200
+/icon.svg 200
+/lab 200
+/projects 200
+/projects/agentic-mcp-gateway 200
+/projects/fincoach 200
+/projects/multi-uav-disaster-response 200
+/projects/trust-safety-arena 200
+/research 200
+/resume 200
+/robots.txt 200
+/sitemap.xml 200
+/resume.pdf 200
+/writing 404
+/projects/missing 404
+/writing/missing 404

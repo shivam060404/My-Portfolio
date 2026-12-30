@@ -1,0 +1,141 @@
+
+added 389 packages in 10s
+
+157 packages are looking for funding
+  run `npm fund` for details
+
+> shivam-portfolio@1.0.0 lint
+> eslint src tests
+
+
+> shivam-portfolio@1.0.0 typecheck
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+
+> shivam-portfolio@1.0.0 content:check
+> vitest run tests/content.test.ts
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.9 /Users/shivamkumar/My Portfolio/shivam-portfolio
+
+
+ Test Files  1 passed (1)
+      Tests  12 passed (12)
+   Start at  12:32:09
+   Duration  190ms (transform 24ms, setup 0ms, import 71ms, tests 15ms, environment 0ms)
+
+
+> shivam-portfolio@1.0.0 test:unit
+> vitest run tests/*.test.ts
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.9 /Users/shivamkumar/My Portfolio/shivam-portfolio
+
+
+ Test Files  5 passed (5)
+      Tests  40 passed (40)
+   Start at  12:32:09
+   Duration  225ms (transform 169ms, setup 0ms, import 290ms, tests 98ms, environment 0ms)
+
+
+> shivam-portfolio@1.0.0 build
+> next build --webpack
+
+▲ Next.js 16.3.4 (webpack)
+✓ Running next.config.mjs took 8ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.8s
+  Running TypeScript ...
+  Finished TypeScript in 2.4s ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/19) ...
+  Generating static pages using 9 workers (4/19) 
+  Generating static pages using 9 workers (9/19) 
+  Generating static pages using 9 workers (14/19) 
+✓ Generating static pages using 9 workers (19/19) in 441ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /ask
+├ ○ /contact
+├ ○ /experience
+├ ○ /icon.svg
+├ ○ /lab
+├ ○ /projects
+├   /projects/[slug]
+│ ├ ● /projects/trust-safety-arena
+│ ├ ● /projects/agentic-mcp-gateway
+│ ├ ● /projects/multi-uav-disaster-response
+│ └ ● /projects/fincoach
+├ ○ /research
+├ ○ /resume
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+├ ○ /writing
+└ ● /writing/[slug]
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+
+> shivam-portfolio@1.0.0 test:routes
+> NODE_ENV=production node scripts/smoke.cjs
+
+✓ Running next.config.mjs took 11ms
+/ 200
+/about 200
+/ask 200
+/contact 200
+/experience 200
+/icon.svg 200
+/lab 200
+/projects 200
+/projects/agentic-mcp-gateway 200
+/projects/fincoach 200
+/projects/multi-uav-disaster-response 200
+/projects/trust-safety-arena 200
+/research 200
+/resume 200
+/robots.txt 200
+/sitemap.xml 200
+/writing 404
+Error: Internal: NoFallbackError
+    at p (.next/server/chunks/635.js:160:1229)
+    at responseGenerator (.next/server/chunks/635.js:160:4580)
+/projects/missing 404
+Error: Internal: NoFallbackError
+    at p (.next/server/chunks/635.js:160:1229)
+    at responseGenerator (.next/server/chunks/635.js:160:4580)
+/writing/missing 404
+Static crawl 13 ['/', '/about', '/ask', '/contact', '/experience', '/lab', '/projects', '/projects/agentic-mcp-gateway', '/projects/fincoach', '/projects/multi-uav-disaster-response', '/projects/trust-safety-arena', '/research', '/resume']
+
+> shivam-portfolio@1.0.0 test:e2e
+> playwright test
+
+[WebServer] (node:5743) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] ⨯ Failed to start server
+[WebServer] Error: listen EPERM: operation not permitted 127.0.0.1:3456
+[WebServer]     at <unknown> (Error: listen EPERM: operation not permitted 127.0.0.1:3456) {
+[WebServer]   code: 'EPERM',
+[WebServer]   errno: -1,
+[WebServer]   syscall: 'listen',
+[WebServer]   address: '127.0.0.1',
+[WebServer]   port: 3456
+[WebServer] }
+Error: Process from config.webServer was not able to start. Exit code: 1
+

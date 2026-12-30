@@ -1,0 +1,18 @@
+{"slug":"approval-boundaries","title":"Where approval belongs in a tool workflow","summary":"A dependency graph can make the scope of a retry visible.","tags":["Agents"],"status":"draft","related":"agentic-mcp-gateway"}
+---
+A request to open an issue and announce it sounds like one action. It becomes at least two writes across different services. The Gateway team used validation, approval gates and redacted logs to make execution reviewable.
+
+## Follow the issue ID
+
+In the portfolio simulation, Slack and Sheets need the same generated issue ID. If the sheet update fails after the announcement, replaying the entire plan could duplicate both the issue and the message.
+
+## Proposed improvement
+
+Bind approval to an immutable plan revision. Require a new decision whenever the destination or payload changes. The following design sketch illustrates that recommendation.
+
+```ts
+if (approvedRevision !== currentRevision) return requestReview()
+return retryFailedStep(issueId)
+```
+
+A revision check alone cannot prevent duplicate writes after a timeout. The receiving tool also needs a way to recognize the same request.

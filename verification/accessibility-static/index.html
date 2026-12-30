@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Portfolio static accessibility audit</title>
+<style>body{font:16px system-ui;padding:24px} iframe{position:absolute;left:-2500px;top:0;border:0}</style>
+<h1>Portfolio static accessibility audit</h1><p id="status" aria-live="polite">Starting</p><ul id="results"></ul>
+<script>
+const jobs=[{"name": "about-dark.html", "width": 320, "label": "/about \u00b7 dark \u00b7 320px"}, {"name": "about-light.html", "width": 1440, "label": "/about \u00b7 light \u00b7 1440px"}, {"name": "ask-dark.html", "width": 320, "label": "/ask \u00b7 dark \u00b7 320px"}, {"name": "ask-light.html", "width": 1440, "label": "/ask \u00b7 light \u00b7 1440px"}, {"name": "contact-dark.html", "width": 320, "label": "/contact \u00b7 dark \u00b7 320px"}, {"name": "contact-light.html", "width": 1440, "label": "/contact \u00b7 light \u00b7 1440px"}, {"name": "experience-dark.html", "width": 320, "label": "/experience \u00b7 dark \u00b7 320px"}, {"name": "experience-light.html", "width": 1440, "label": "/experience \u00b7 light \u00b7 1440px"}, {"name": "index-dark.html", "width": 320, "label": "/ \u00b7 dark \u00b7 320px"}, {"name": "index-light.html", "width": 1440, "label": "/ \u00b7 light \u00b7 1440px"}, {"name": "lab-dark.html", "width": 320, "label": "/lab \u00b7 dark \u00b7 320px"}, {"name": "lab-light.html", "width": 1440, "label": "/lab \u00b7 light \u00b7 1440px"}, {"name": "projects-agentic-mcp-gateway-dark.html", "width": 320, "label": "/projects/agentic-mcp-gateway \u00b7 dark \u00b7 320px"}, {"name": "projects-agentic-mcp-gateway-light.html", "width": 1440, "label": "/projects/agentic-mcp-gateway \u00b7 light \u00b7 1440px"}, {"name": "projects-fincoach-dark.html", "width": 320, "label": "/projects/fincoach \u00b7 dark \u00b7 320px"}, {"name": "projects-fincoach-light.html", "width": 1440, "label": "/projects/fincoach \u00b7 light \u00b7 1440px"}, {"name": "projects-multi-uav-disaster-response-dark.html", "width": 320, "label": "/projects/multi-uav-disaster-response \u00b7 dark \u00b7 320px"}, {"name": "projects-multi-uav-disaster-response-light.html", "width": 1440, "label": "/projects/multi-uav-disaster-response \u00b7 light \u00b7 1440px"}, {"name": "projects-trust-safety-arena-dark.html", "width": 320, "label": "/projects/trust-safety-arena \u00b7 dark \u00b7 320px"}, {"name": "projects-trust-safety-arena-light.html", "width": 1440, "label": "/projects/trust-safety-arena \u00b7 light \u00b7 1440px"}, {"name": "projects-dark.html", "width": 320, "label": "/projects \u00b7 dark \u00b7 320px"}, {"name": "projects-light.html", "width": 1440, "label": "/projects \u00b7 light \u00b7 1440px"}, {"name": "research-dark.html", "width": 320, "label": "/research \u00b7 dark \u00b7 320px"}, {"name": "research-light.html", "width": 1440, "label": "/research \u00b7 light \u00b7 1440px"}, {"name": "resume-dark.html", "width": 320, "label": "/resume \u00b7 dark \u00b7 320px"}, {"name": "resume-light.html", "width": 1440, "label": "/resume \u00b7 light \u00b7 1440px"}];
+let completed=0, failures=0, review=0;
+const pending=new Map();
+function launch(){
+ const job=jobs.shift();
+ if(!job)return;
+ const iframe=document.createElement('iframe');
+ iframe.title=job.label; iframe.width=job.width; iframe.height=900; iframe.src=job.name;
+ document.body.append(iframe); pending.set(iframe.contentWindow,{job,iframe});
+}
+addEventListener('message',e=>{
+ const state=pending.get(e.source);
+ if(!state||e.data?.label!==state.job.label)return;
+ pending.delete(e.source);state.iframe.remove();
+ const {label,violations=[],incomplete=[],width,error}=e.data;
+ const found=error||violations.length||width>state.job.width;
+ failures+=Number(Boolean(found)); review+=incomplete.length; completed++;
+ const li=document.createElement('li');
+ li.textContent=label+' — '+(found?'FAIL: '+(error||[...violations,width>state.job.width?'overflow '+width+'px':''].filter(Boolean).join('; ')):'PASS, '+incomplete.length+' manual review flags '+incomplete.join(' | '));
+ document.querySelector('#results').append(li);
+ document.querySelector('#status').textContent=completed+' audited, '+failures+' failed, '+review+' manual review flags';
+ launch();
+});
+launch();launch();launch();
+</script></html>

@@ -1,0 +1,13 @@
+{"slug":"reading-unsafe-recall","title":"What 100% precision leaves out","summary":"Three ways of reading one safety evaluation.","tags":["Evaluation"],"status":"draft","related":"trust-safety-arena"}
+---
+The Arena defender reported 90% accuracy. That number combines correct decisions on safe and unsafe inputs. It cannot tell a reviewer how often the defender missed a threat.
+
+## Change the denominator
+
+Of the inputs the defender flagged, 100% were unsafe in the reported evaluation. Reverse the question. Of all unsafe examples, how many did it flag? The answer drops to 79.2%.
+
+The 8B teacher reached 71.4% unsafe recall. Subtracting that from the defender’s recall gives 7.8 percentage points. There is no corresponding teacher precision figure here, so the comparison stops at recall.
+
+## Proposed improvement
+
+Publish the class counts and repeat evaluation across different attack families. That would let a reviewer ask whether the overall gain comes from a single family of attacks.
