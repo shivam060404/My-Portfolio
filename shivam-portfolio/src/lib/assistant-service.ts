@@ -39,8 +39,20 @@ const config = z.object({
   PORTFOLIO_RAG_MINUTE_LIMIT: z.coerce.number().int().min(1).max(60).default(8),
 });
 export function assistantConfig() {
+  const env = process.env;
+  // Keep each URL/token pair together. The Marketplace integration supplies the KV pair.
+  const direct = Boolean(
+    env.UPSTASH_REDIS_REST_URL?.trim() && env.UPSTASH_REDIS_REST_TOKEN?.trim(),
+  );
   const settings = config.safeParse({
-    ...process.env,
+    ...env,
+    UPSTASH_REDIS_REST_URL: (direct
+      ? env.UPSTASH_REDIS_REST_URL
+      : env.KV_REST_API_URL
+    )?.trim(),
+    UPSTASH_REDIS_REST_TOKEN: direct
+      ? env.UPSTASH_REDIS_REST_TOKEN
+      : env.KV_REST_API_TOKEN,
     PORTFOLIO_RAG_DAILY_LIMIT:
       process.env.PORTFOLIO_RAG_DAILY_LIMIT || undefined,
     PORTFOLIO_RAG_MINUTE_LIMIT:
