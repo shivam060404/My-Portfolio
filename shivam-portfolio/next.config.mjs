@@ -4,6 +4,9 @@ const csp =
   "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'";
 export default {
   poweredByHeader: false,
+  outputFileTracingIncludes: {
+    "/api/ask": ["./src/content/projects/**/*.mdx", "./src/content/writing/**/*.mdx"],
+  },
   async headers() {
     return [
       {
