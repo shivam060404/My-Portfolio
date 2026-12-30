@@ -31,6 +31,7 @@ export const schema = base.extend({
   demo: z.enum(["arena", "gateway", "uav", "fincoach"]),
 });
 export function files(dir: string) {
+  if (!fs.existsSync(dir)) return [];
   return fs
     .readdirSync(dir)
     .filter((f) => f.endsWith(".mdx"))
