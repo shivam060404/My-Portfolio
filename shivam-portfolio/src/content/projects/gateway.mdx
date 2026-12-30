@@ -1,0 +1,11 @@
+{"title":"Agentic MCP Gateway","slug":"agentic-mcp-gateway","status":"published","featuredOrder":2,"demo":"gateway","summary":"Turn a natural-language request into a sequence of tool calls a person can inspect and approve.","role":"On this team project I worked on workflow orchestration, validation, human approval and parameter redaction.","technologies":["LLaMA 3.3-70B","FastAPI","React","Python","SSE"],"links":[],"steps":["Parse request","Order dependencies","Validate","Human approval","Execute tools","Redacted log + SSE"],"metrics":[]}
+---
+## When one tool needs another
+
+LLaMA parses the request. The gateway orders operations in a directed acyclic graph. Independent calls can proceed together once prerequisites are ready. Server-sent events carry progress to the interface.
+
+## Tradeoffs and evaluation
+
+Approval adds a pause before execution. It gives a reviewer a chance to catch a valid but unintended action. Redaction protects sensitive parameters at the cost of some debugging detail.
+
+A useful check is whether rejecting a plan prevents every downstream action. The browser replay illustrates this check with synthetic data. It cannot establish reliability or latency for the team’s integrations.

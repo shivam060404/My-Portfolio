@@ -1,8 +1,0 @@
-set -e
-npm ci --offline --cache ../cache --no-audit
-for task in lint typecheck content:check test:unit build; do npm run "$task"; done
-git diff --check
-npm run test:routes
-python3 ../crawl.py
-python3 ../preview.py
-npm run test:e2e

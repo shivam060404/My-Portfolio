@@ -1,0 +1,11 @@
+{"title":"Trust & Safety Adversarial Arena","slug":"trust-safety-arena","status":"published","featuredOrder":1,"demo":"arena","summary":"Can a 1.5B defender catch more unsafe inputs than its 8B teacher?","role":"I built the OpenEnv arena and the GRPO training pipeline using TRL and LoRA.","technologies":["OpenEnv","PyTorch","GRPO","TRL","LoRA","FastAPI","Docker"],"links":[],"steps":["3 attackers","1.5B defender","9 reward components","GRPO update ↺"],"metrics":[{"name":"Accuracy","value":90,"unit":"%","context":"Defender"},{"name":"Precision","value":100,"unit":"%","context":"Defender"},{"name":"Unsafe recall","value":79.2,"unit":"%","context":"Defender"},{"name":"Unsafe recall","value":71.4,"unit":"%","context":"Teacher"}]}
+---
+## Training against changing attacks
+
+Three red-team agents adapt as the defender learns. The reward signal combines nine components. GRPO updates the defender for the next round. LoRA limits how many parameters need training, with less freedom to change the base model than full fine-tuning.
+
+## Reading the evaluation
+
+The defender had 90% accuracy and caught 7.8 percentage points more unsafe inputs than the teacher in the reported evaluation. The 8B teacher reached 71.4% unsafe recall in the same evaluation. The defender’s 100% precision means every flagged example was unsafe. The defender’s 79.2% unsafe recall means it still missed unsafe examples. Accuracy counts correct decisions across both classes.
+
+These figures describe one evaluation. Sample size and uncertainty are unavailable, so the gap alone cannot establish generalization to new attacks.
