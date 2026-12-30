@@ -32,8 +32,15 @@ export const schema = base.extend({
 });
 export function files(dir: string) {
   if (!fs.existsSync(dir)) return [];
-  return fs
-    .readdirSync(dir)
+  let entries: string[];
+  try {
+    entries = fs.readdirSync(dir);
+  } catch (error) {
+    if (error && typeof error === "object" && "code" in error && error.code === "ENOENT")
+      return [];
+    throw error;
+  }
+  return entries
     .filter((f) => f.endsWith(".mdx"))
     .map((f) => {
       const [head, ...body] = fs
