@@ -306,3 +306,32 @@ it.each([
   });
   expect(mock).not.toHaveBeenCalled();
 });
+
+it("uses the Vercel Marketplace Redis credential pair when only that pair is complete", async () => {
+  vi.stubEnv("UPSTASH_REDIS_REST_URL", "");
+  vi.stubEnv("UPSTASH_REDIS_REST_TOKEN", "leftover-token");
+  vi.stubEnv("KV_REST_API_URL", "https://marketplace.upstash.io");
+  vi.stubEnv("KV_REST_API_TOKEN", "marketplace-test-token");
+  const mock = vi.fn().mockResolvedValue(Response.json({ result: 0 }));
+  vi.stubGlobal("fetch", mock);
+  expect((await (await POST(request())).json()).mode).toBe("local");
+  expect(mock).toHaveBeenCalledExactlyOnceWith(
+    "https://marketplace.upstash.io",
+    expect.objectContaining({
+      headers: expect.objectContaining({
+        Authorization: "Bearer marketplace-test-token",
+      }),
+    }),
+  );
+});
+
+it("rejects incomplete Redis credentials instead of mixing providers or using a read-only token", async () => {
+  vi.stubEnv("UPSTASH_REDIS_REST_TOKEN", "");
+  vi.stubEnv("KV_REST_API_URL", "");
+  vi.stubEnv("KV_REST_API_TOKEN", "marketplace-test-token");
+  vi.stubEnv("KV_REST_API_READ_ONLY_TOKEN", "fixture-read-only-token");
+  const mock = vi.fn();
+  vi.stubGlobal("fetch", mock);
+  expect((await (await POST(request())).json()).mode).toBe("local");
+  expect(mock).not.toHaveBeenCalled();
+});
