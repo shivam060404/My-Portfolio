@@ -65,7 +65,7 @@ With Sarvam enabled, submission sends the question, up to three earlier question
 
 ### Provisioning and live verification
 
-Create or select an Upstash Redis database with REST enabled. Select Free when your account offers it and place the database near the Vercel function region where practical. Copy the REST URL and write-capable REST token directly into the server environment along with the Sarvam key, model and enable flag. A read-only Redis token cannot reserve quota. Keep production credentials separate from preview credentials. The app uses Redis for atomic counters only. It has no model or cache dependency for public pages.
+Create or select an Upstash Redis database with REST enabled. Select Free when your account offers it and place the database near the Vercel function region where practical. Copy the REST URL and write-capable REST token directly into the server environment along with the Sarvam key, model and enable flag. If you connect Upstash through Vercel Marketplace, its automatically provisioned `KV_REST_API_URL` and `KV_REST_API_TOKEN` also work. The app prefers a complete explicit Upstash pair and never combines values from the two pairs. A read-only Redis token cannot reserve quota. Keep production credentials separate from preview credentials. The app uses Redis for atomic counters only. It has no model or cache dependency for public pages.
 
 For Vercel, set the variables under the intended project and environment, then redeploy the same commit. The /ask page reads configuration when it builds, and /api/ask checks it at runtime. The route uses the Node.js runtime with a 15-second maximum function duration and an 8-second upstream deadline. To disable model calls, turn off the enable flag and redeploy.
 
